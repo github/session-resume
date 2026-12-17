@@ -21,33 +21,16 @@
   "keywords": [],
   "license": "MIT",
   "prettier": "@github/prettier-config",
-  "eslintConfig": {
-    "root": true,
-    "parser": "@typescript-eslint/parser",
-    "extends": [
-      "plugin:github/browser",
-      "plugin:github/recommended",
-      "plugin:github/typescript"
-    ]
-  },
   "devDependencies": {
     "@github/prettier-config": "0.0.4",
     "@types/node": "^24.7.1",
     "@vitest/browser": "^4.1.12",
     "@vitest/browser-playwright": "^4.1.12",
-    "eslint": "^8.12.0",
+    "eslint": "^9.39.5",
     "eslint-plugin-escompat": "3.11.6",
-    "eslint-plugin-github": "^4.1.3",
+    "eslint-plugin-github": "^5.1.8",
     "playwright": "^1.60.0",
     "typescript": "^5.9.3",
     "vitest": "^4.1.12"
-  },
-  "overrides": {
-    "eslint": {
-      "file-entry-cache": "^8.0.0"
-    }
-  },
-  "eslintIgnore": [
-    "dist/"
-  ]
+  }
 }
