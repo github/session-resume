@@ -17,6 +17,9 @@ export default defineConfig([
   {
     files: ['test/**/*.js'],
     languageOptions: {ecmaVersion: 2017},
-    rules: {'import/named': 'off'},
+    rules: {
+      'github/unescaped-html-literal': 'off',
+      'import/named': 'off',
+    },
   },
 ])

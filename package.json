@@ -22,14 +22,14 @@
   "license": "MIT",
   "prettier": "@github/prettier-config",
   "devDependencies": {
-    "@github/prettier-config": "0.0.4",
-    "@types/node": "^24.7.1",
+    "@github/prettier-config": "0.0.6",
+    "@types/node": "^26.6.12",
     "@vitest/browser": "^5.1.2",
     "@vitest/browser-playwright": "^5.1.2",
     "eslint": "^9.39.5",
-    "eslint-plugin-escompat": "3.11.6",
-    "eslint-plugin-github": "^5.1.8",
-    "playwright": "^1.60.0",
+    "eslint-plugin-escompat": "4.1.0",
+    "eslint-plugin-github": "^6.1.2",
+    "playwright": "^1.65.2",
     "typescript": "^5.9.3",
     "vitest": "^5.1.2"
   }
