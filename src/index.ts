@@ -46,7 +46,7 @@ type HTMLCheckableInputElement = HTMLInputElement & {
 }
 
 function isHTMLCheckableInputElement(
-  field: HTMLInputElement | HTMLTextAreaElement
+  field: HTMLInputElement | HTMLTextAreaElement,
 ): field is HTMLCheckableInputElement {
   return field instanceof HTMLInputElement && /checkbox|radio/.test(field.type)
 }
@@ -135,7 +135,7 @@ export function restoreResumableFields(id: string, options?: RestoreOptions): vo
     const resumeEvent = new CustomEvent('session:resume', {
       bubbles: true,
       cancelable: true,
-      detail: {targetId: fieldId, targetValue: value}
+      detail: {targetId: fieldId, targetValue: value},
     })
 
     if (document.dispatchEvent(resumeEvent)) {

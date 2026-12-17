@@ -34,8 +34,8 @@ describe('session-resume', function () {
           ['my-first-checkbox', 'first-checkbox-value'],
           ['my-checked-checkbox', 'checked-checkbox-value'],
           ['my-single-select-field', ['second']],
-          ['my-multiple-select-field', ['first', 'second']]
-        ])
+          ['my-multiple-select-field', ['first', 'second']],
+        ]),
       )
       restoreResumableFields('test-persist')
 
@@ -57,7 +57,7 @@ describe('session-resume', function () {
         },
         getItem(key) {
           return JSON.parse(fakeStorageBackend[key] || null)
-        }
+        },
       }
 
       fakeStorage.setItem(
@@ -65,8 +65,8 @@ describe('session-resume', function () {
         JSON.stringify([
           ['my-first-field', 'test2'],
           ['my-single-select-field', ['second']],
-          ['my-multiple-select-field', ['first', 'second']]
-        ])
+          ['my-multiple-select-field', ['first', 'second']],
+        ]),
       )
       restoreResumableFields('test-persist', {storage: fakeStorage})
 
@@ -82,8 +82,8 @@ describe('session-resume', function () {
         'session-resume:test-persist',
         JSON.stringify([
           ['my-first-field', 'test2'],
-          ['non-existant-field', 'test3']
-        ])
+          ['non-existant-field', 'test3'],
+        ]),
       )
       document.querySelector('#my-first-field').value = 'first-field-value'
       document.querySelector('#my-second-field').value = 'second-field-value'
@@ -96,7 +96,7 @@ describe('session-resume', function () {
       // Some fields we want to restore are not always present in the DOM
       // and may be added later. We hold onto the values until they're needed.
       expect(JSON.parse(sessionStorage.getItem('session-resume:test-persist'))).toEqual(
-        expect.arrayContaining([['non-existant-field', 'test3']])
+        expect.arrayContaining([['non-existant-field', 'test3']]),
       )
     })
 
@@ -146,7 +146,7 @@ describe('session-resume', function () {
 
         sessionStorage.setItem(
           'session-resume:test-persist',
-          JSON.stringify([['my-first-checkbox', 'first-checkbox-value']])
+          JSON.stringify([['my-first-checkbox', 'first-checkbox-value']]),
         )
         restoreResumableFields('test-persist')
       })
@@ -167,8 +167,8 @@ describe('session-resume', function () {
           ['my-first-field', 'test1'],
           ['my-second-field', 'test2'],
           ['my-single-select-field', ['first']],
-          ['my-multiple-select-field', ['first', 'second']]
-        ])
+          ['my-multiple-select-field', ['first', 'second']],
+        ]),
       )
     })
 
@@ -186,7 +186,7 @@ describe('session-resume', function () {
         },
         getItem(key) {
           return JSON.parse(fakeStorageBackend[key] || null)
-        }
+        },
       }
 
       persistResumableFields('test-persist', {storage: fakeStorage})
@@ -196,8 +196,8 @@ describe('session-resume', function () {
           ['my-first-field', 'test1'],
           ['my-second-field', 'test2'],
           ['my-single-select-field', ['second']],
-          ['my-multiple-select-field', ['first', 'second']]
-        ])
+          ['my-multiple-select-field', ['first', 'second']],
+        ]),
       )
     })
 
@@ -217,8 +217,8 @@ describe('session-resume', function () {
           ['my-second-field', 'test2'],
           ['my-single-select-field', ['second']],
           ['my-multiple-select-field', ['first', 'second']],
-          ['non-existant-field', 'test3']
-        ])
+          ['non-existant-field', 'test3'],
+        ]),
       )
     })
 
@@ -229,8 +229,8 @@ describe('session-resume', function () {
           ['my-first-field', 'old data'],
           ['my-second-field', 'old data'],
           ['my-single-select-field', 'first'],
-          ['my-multiple-select-field', ['first', 'second']]
-        ])
+          ['my-multiple-select-field', ['first', 'second']],
+        ]),
       )
       document.querySelector('#my-first-field').value = 'test1'
       document.querySelector('#my-second-field').value = 'test2'
@@ -245,8 +245,8 @@ describe('session-resume', function () {
           ['my-first-field', 'test1'],
           ['my-second-field', 'test2'],
           ['my-single-select-field', ['second']],
-          ['my-multiple-select-field', ['second']]
-        ])
+          ['my-multiple-select-field', ['second']],
+        ]),
       )
     })
 
@@ -258,7 +258,7 @@ describe('session-resume', function () {
       persistResumableFields('test-persist', {selector: '#my-first-field'})
 
       expect(JSON.parse(sessionStorage.getItem('session-resume:test-persist'))).toEqual(
-        expect.arrayContaining([['my-first-field', 'test1']])
+        expect.arrayContaining([['my-first-field', 'test1']]),
       )
     })
 
@@ -281,8 +281,8 @@ describe('session-resume', function () {
       expect(JSON.parse(sessionStorage.getItem('session-resume:test-persist'))).toEqual(
         expect.arrayContaining([
           ['my-first-field', 'test1'],
-          ['my-second-field', 'test2']
-        ])
+          ['my-second-field', 'test2'],
+        ]),
       )
     })
 
@@ -294,7 +294,7 @@ describe('session-resume', function () {
       persistResumableFields('test-persist', {fields: document.querySelectorAll('#my-second-field')})
 
       expect(JSON.parse(sessionStorage.getItem('session-resume:test-persist'))).toEqual(
-        expect.arrayContaining([['my-second-field', 'test2']])
+        expect.arrayContaining([['my-second-field', 'test2']]),
       )
     })
   })
