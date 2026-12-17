@@ -24,13 +24,13 @@
   "devDependencies": {
     "@github/prettier-config": "0.0.4",
     "@types/node": "^24.7.1",
-    "@vitest/browser": "^4.1.12",
-    "@vitest/browser-playwright": "^4.1.12",
+    "@vitest/browser": "^5.1.2",
+    "@vitest/browser-playwright": "^5.1.2",
     "eslint": "^9.39.5",
     "eslint-plugin-escompat": "3.11.6",
     "eslint-plugin-github": "^5.1.8",
     "playwright": "^1.60.0",
     "typescript": "^5.9.3",
-    "vitest": "^4.1.12"
+    "vitest": "^5.1.2"
   }
 }
